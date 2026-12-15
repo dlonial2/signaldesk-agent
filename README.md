@@ -17,7 +17,7 @@ SignalDesk only analyzes text submitted by the user. It does not connect to moni
 Requires Node.js 18+ and a Cloudflare account with Workers AI enabled.
 
 ```sh
-npm install
+npm ci
 npm run build
 npm run dev
 ```
@@ -37,7 +37,7 @@ The tool extracts the 5xx, latency, and deployment signals. The assistant uses t
 ## Project links
 
 - **GitHub repository:** https://github.com/dlonial2/signaldesk-agent
-- **Live demo:** Not deployed yet. Run `npm run deploy` to publish it to your Cloudflare account.
+- **Temporary live preview:** https://signaldesk-agent.ablaze-furniture-b7e.workers.dev
 - **AI prompt history:** [PROMPT_HISTORY.md](./PROMPT_HISTORY.md)
 
-The source and deployment configuration are included in this repository. A live deployment and end-to-end Cloudflare verification are still pending.
+The preview is deployed to a temporary Cloudflare account. Use the private claim link provided with this submission within 60 minutes to keep the deployment; do not publish that claim link in this repository.
