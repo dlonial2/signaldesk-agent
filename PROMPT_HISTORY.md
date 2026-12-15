@@ -1,19 +1,32 @@
-# Prompt history
+# AI coding prompt history
 
-ChatGPT/Codex was the AI coding assistant used for this assignment. The original assignment and implementation prompts are recorded below.
+AI coding assistant: ChatGPT/Codex.
 
-## Prompt 1 — assignment brief
+This log records the prompts and decisions used for the assignment. The project idea, SignalDesk, was selected by the assistant in response to the assignment; it was not supplied in the original assignment brief.
+
+## 1. Assignment brief (user-provided)
 
 > Optional Assignment: Please share GitHub repo URL for the project here. We plan to fast track candidates who complete an assignment to build a type of AI-powered application on Cloudflare. An AI-powered application should include an LLM (recommend using Llama 3.3 on Workers AI), or an external LLM of your choice; workflow / coordination (recommend using Workflows, Workers or Durable Objects); user input via chat or voice (recommend using Pages or Realtime); and memory or state. Find additional documentation here: https://developers.cloudflare.com/agents/. AI-assisted coding is encouraged, but you have to submit prompt history.
 
-## Prompt 2 — project direction and implementation
+## 2. User's follow-up prompts
 
-> Turn this assignment into a concrete Cloudflare Agents project in the current workspace. Inspect the workspace and current Cloudflare Agents docs first. Build an incident-triage chat app called SignalDesk for software teams. Include Llama 3.3 on Workers AI, a Durable Object chat agent with a bounded multi-step tool loop, user chat input, and persistent chat/case state. Make the app clear that it only analyzes user-provided text and does not access live production systems. Include the prompts used in a prompt-history file. Build the frontend, server, Cloudflare config, and a README with local run/deploy instructions.
+- “how to proceed”
+- “y cant u do this fro me”
+- “continue”
 
-## Prompt 3 — visual and interaction design
+The user then authorized creating a public GitHub repository for the project and asked the assistant to continue.
 
-> Give SignalDesk a polished, responsive incident-response interface: dark operations-room palette, concise intro, clickable example incidents, streaming chat, a live case-file panel for extracted signals and first checks, status indicators, and a clear note that the app is not connected to live systems. Keep the layout useful on mobile.
+## 3. Assistant's implementation direction
 
-## Human review before submission
+The assistant chose an incident-triage chat app named SignalDesk and translated the brief into this implementation plan:
 
-Review the generated code and run it with a Cloudflare account. Verify the chat, tool call, persisted messages, and case state in a deployed environment. Then replace the placeholder in the README with the GitHub repository URL and live demo URL.
+- Use Llama 3.3 through Workers AI.
+- Use a Cloudflare Agents SDK chat agent backed by a Durable Object.
+- Provide a React chat interface with example incident prompts.
+- Store chat and structured incident context as Durable Object state.
+- Keep analysis bounded to text supplied by the user; do not connect to production systems or perform actions.
+- Include local run and Cloudflare deployment instructions.
+
+## 4. Human review still required
+
+Review the implementation, install dependencies, run the app, and verify the chat, tool call, and persisted case state against a Cloudflare account. Deployment and end-to-end verification have not been completed yet.
