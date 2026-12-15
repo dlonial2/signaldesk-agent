@@ -27,6 +27,13 @@ The assistant chose an incident-triage chat app named SignalDesk and translated 
 - Keep analysis bounded to text supplied by the user; do not connect to production systems or perform actions.
 - Include local run and Cloudflare deployment instructions.
 
-## 4. Human review still required
+## 4. Build and deployment
 
-Review the implementation, install dependencies, run the app, and verify the chat, tool call, and persisted case state against a Cloudflare account. Deployment and end-to-end verification have not been completed yet.
+- `npm install` completed, and `npm run build` succeeded.
+- Wrangler's deployment dry run succeeded and found the AI, Durable Object, and static asset bindings.
+- SignalDesk was deployed to a temporary Cloudflare preview account. The live page returned HTTP 200.
+- The preview must be claimed within 60 minutes to keep it. Its claim link is private and is not stored in this repository.
+
+## 5. Human review still required
+
+Try an incident scenario in the deployed chat and confirm the model response and persisted case state. Claim the temporary Cloudflare account with the private claim link before it expires.
